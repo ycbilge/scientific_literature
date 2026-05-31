@@ -1,6 +1,7 @@
 # MULDER: A Multilingual Dataset for Term-Definition Extraction in Scientific Literature
 
 > Necva Bölücü, Yunus Can Bilge, Zehra Yücel, Dilber Çetintaş
+
 > CSIRO, Hacettepe University, Necmettin Erbakan University, Malatya Turgut Ozal University
 
 ---
@@ -32,6 +33,4 @@ oriented augmentation benchmark containing 777 automatically
 retrieved ArXiv abstracts annotated for term-definition extraction.
 Finally, we present benchmark experiments and a reproducible eval-
 uation framework demonstrating how these datasets can support fu-
-ture research on concept-aware scientific retrieval. The datasets and
-code are available at: https://github.com/bolucunecva/multilingual-
-term-definition.
+ture research on concept-aware scientific retrieval. 
