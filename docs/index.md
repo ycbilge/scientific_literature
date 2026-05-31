@@ -1,6 +1,6 @@
 # MULDER: A Multilingual Dataset for Term-Definition Extraction in Scientific Literature
 
-CIKM '26 · [Paper](#) · [Code](https://github.com/bolucunecva/multilingual-term-definition) · [Dataset](https://zenodo.org/records/20475284)
+ [Paper](#) · [Code](https://github.com/bolucunecva/multilingual-term-definition) · [Dataset](https://zenodo.org/records/20475284)
 
 > Necva Bölücü, Yunus Can Bilge, Zehra Yücel, Dilber Çetintaş  
 > CSIRO · Hacettepe University · Necmettin Erbakan University · Malatya Turgut Ozal University
